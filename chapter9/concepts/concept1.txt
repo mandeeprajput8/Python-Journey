@@ -1,0 +1,4 @@
+Hello this is the file that is being written using the open() function.
+This is the very first file that we are writing to understand the concept of file operation.
+Mandeep is a very loving and nice guy.
+Mandeep has a keen interest and data science and python programming lang.

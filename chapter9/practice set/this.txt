@@ -1,0 +1,2 @@
+hello this is me learning about file operations using python 
+this is a this.txt file and we are now gonna make a copy of this file as practice question.
